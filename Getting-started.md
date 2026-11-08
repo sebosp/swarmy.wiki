@@ -2,7 +2,7 @@
 
 Download the release of your system from
 [the releases](https://github.com/sebosp/swarmy/releases/latest); the app updates itself. The
-details are in [Installation](https://github.com/sebosp/swarmy/blob/main/docs/Installation.md).
+details are in [[Installation]].
 
 1. **Config**: the replays directory, the Map Caches Path (where the maps are downloaded from
    Blizzard's depot, once per map), the duplicate replays folder and the new replays watcher.

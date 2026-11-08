@@ -19,5 +19,12 @@ whose views open in a browser.
 - [[Patches and units]]: Patch Overview, Patch Evolution, Unit Overview, Ability, Race Detail.
 - [[Viewers]]: a replay in Rerun and in swarmy-bevy.
 
-The statistics are explained in the Help view of the app and in
-[Statistics](https://github.com/sebosp/swarmy/blob/main/docs/Statistics.md).
+Reference:
+
+- [[Installation]]: the releases, the logs, the remote backend, the appearance, the sidecars, the
+  browser version and the administrator key.
+- [[Statistics]]: what the snapshot has and what swarmy shows from it.
+- [[Development]]: building and testing swarmy.
+- [[Roadmap]].
+
+The statistics are also explained in the Help view of the app.

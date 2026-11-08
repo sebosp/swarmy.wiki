@@ -1,7 +1,7 @@
 # Browser version
 
 `swarmy --serve` runs the backend of swarmy alone, on port 7878 by default, and serves the same
-views to a browser. The address of the window follows the view (`#/player?name=Serral`), so a
+views to a browser, set up as in [Installation](Installation#browser-version). The address of the window follows the view (`#/player?name=Serral`), so a
 view can be shared by its link.
 
 - **Administrator key**: Scan, Optimize and the settings ask for the key of the server, typed in
